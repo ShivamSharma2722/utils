@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/appveen/utils.git#readme",
   "dependencies": {
-    "@datanimbus/mongoose": "^6.13.10",
+    "@datanimbus/mongoose": "^9.12.3",
     "bluebird": "^3.5.3",
     "file-type": "^16.5.3",
     "ioredis": "^6.0.0",
